@@ -79,7 +79,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="mt-8 pt-8 border-t border-neutral-800 text-center text-xs text-neutral-500">
+          <div className="mt-8 pt-8 border-t border-neutral-800 text-center text-xs text-[#7e7e7a]">
             <p>
               &copy; {new Date().getFullYear()} {t('copyright')}
             </p>

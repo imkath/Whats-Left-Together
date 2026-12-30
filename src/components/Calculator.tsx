@@ -334,7 +334,7 @@ export default function Calculator({ intro }: { intro?: React.ReactNode }) {
                     aria-current={state === 'current' ? 'step' : undefined}
                     className={`flex items-center gap-1.5 ${
                       state === 'todo'
-                        ? 'text-neutral-400 dark:text-neutral-500'
+                        ? 'text-neutral-500 dark:text-[#7e7e7a]'
                         : 'text-neutral-900 dark:text-neutral-100'
                     } ${state === 'current' ? 'font-medium' : ''}`}
                   >
@@ -402,7 +402,9 @@ export default function Calculator({ intro }: { intro?: React.ReactNode }) {
                   <div>
                     <label htmlFor="them-name" className="field-label">
                       {tw('nameLabel')}{' '}
-                      <span className="font-normal text-neutral-500">({tw('nameOptional')})</span>
+                      <span className="font-normal text-neutral-500 dark:text-neutral-400">
+                        ({tw('nameOptional')})
+                      </span>
                     </label>
                     <input
                       id="them-name"

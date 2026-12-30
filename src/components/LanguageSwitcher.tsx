@@ -4,8 +4,8 @@ import { useLocale } from 'next-intl';
 import { usePathname } from 'next/navigation';
 
 const OPTIONS = [
-  { code: 'es', label: 'ES', aria: 'Ver en español' },
-  { code: 'en', label: 'EN', aria: 'View in English' },
+  { code: 'es', label: 'ES', aria: 'ES, ver en español' },
+  { code: 'en', label: 'EN', aria: 'EN, view in English' },
 ] as const;
 
 export default function LanguageSwitcher() {

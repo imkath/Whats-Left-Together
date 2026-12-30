@@ -171,7 +171,9 @@ export default function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
               <div>
                 <label htmlFor="feedback-email" className="field-label">
                   {t('emailLabel')}{' '}
-                  <span className="font-normal text-neutral-500">({t('optional')})</span>
+                  <span className="font-normal text-neutral-500 dark:text-neutral-400">
+                    ({t('optional')})
+                  </span>
                 </label>
                 <input
                   id="feedback-email"
