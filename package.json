@@ -23,9 +23,9 @@
   "dependencies": {
     "@nivo/core": "^0.99.0",
     "@nivo/line": "^0.99.0",
-    "@opennextjs/cloudflare": "^1.20.13",
+    "@opennextjs/cloudflare": "^1.21.2",
     "@solar-icons/react": "^1.1.0",
-    "next": "^15.5.28",
+    "next": "^15.5.31",
     "next-intl": "^4.14.9",
     "next-themes": "^0.4.6",
     "react": "^19.2.4",
