@@ -264,7 +264,7 @@ export default function MethodologyPage() {
                     href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8599276/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 text-sm font-medium mt-2 inline-block"
+                    className="text-primary-600 hover:text-primary-700 dark:text-[#a8a8a4] dark:hover:text-primary-300 text-sm font-medium mt-2 inline-block"
                   >
                     {t('section5.readArticle')}
                   </a>
@@ -454,7 +454,7 @@ export default function MethodologyPage() {
                     href="https://population.un.org/wpp/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300"
+                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-4"
                   >
                     https://population.un.org/wpp/
                   </a>
@@ -465,7 +465,7 @@ export default function MethodologyPage() {
                     href="https://www.who.int/data/gho"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300"
+                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-4"
                   >
                     https://www.who.int/data/gho
                   </a>
@@ -476,7 +476,7 @@ export default function MethodologyPage() {
                     href="https://www.mortality.org"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300"
+                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-4"
                   >
                     www.mortality.org
                   </a>
@@ -494,7 +494,7 @@ export default function MethodologyPage() {
                     href="https://ourworldindata.org/time-use"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300"
+                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-4"
                   >
                     https://ourworldindata.org/time-use
                   </a>
@@ -505,7 +505,7 @@ export default function MethodologyPage() {
                     href="https://www.bls.gov/tus/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300"
+                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-4"
                   >
                     https://www.bls.gov/tus/
                   </a>
@@ -523,7 +523,7 @@ export default function MethodologyPage() {
                     href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8599276/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300"
+                    className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-4"
                   >
                     https://doi.org/10.1093/geront/gnab116
                   </a>
