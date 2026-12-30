@@ -126,6 +126,7 @@ export default function VisualizationChart({ data, forceDark = false }: Visualiz
         <ResponsiveLine
           data={nivoData}
           theme={nivoTheme}
+          ariaLabel={t('title')}
           colors={seriesColors}
           margin={{ top: 10, right: 16, bottom: 50, left: 45 }}
           xScale={{ type: 'point' }}
